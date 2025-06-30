@@ -24,5 +24,4 @@ I'm always excited to work on innovative projects or contribute to open-source.<
 <br>📫 Reach me at: LinkedIn or X💬 Ask me about: React, Node.js, or how to make the perfect cup of chai!
 <br> Naeem's GitHub Profile
  <br>Crafting code, one commit at a time.
-/div>
 </div>
