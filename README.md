@@ -142,18 +142,7 @@ The tools I use to design, build and ship products.
 | **AI with engineering judgment** | Use AI to accelerate implementation while reviewing, testing and owning the result. |
 | **Team-first delivery** | Communicate clearly, break down work and help teams move forward together. |
 
-## `05` / GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=NP5555&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2DD4BF&icon_color=2DD4BF&text_color=C9D1D9&rank_icon=github" alt="GitHub profile statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NP5555&layout=compact&hide_border=true&bg_color=0D1117&title_color=2DD4BF&text_color=C9D1D9" alt="Most used programming languages"/>
-
-<img src="https://streak-stats.demolab.com?user=NP5555&hide_border=true&background=0D1117&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
-
-</div>
-
-## `06` / Connect
+## `05` / Connect
 
 Have a product idea, an engineering challenge or an opportunity to collaborate? Let's talk.
 
