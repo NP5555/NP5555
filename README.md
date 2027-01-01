@@ -1,27 +1,170 @@
-<div align="center"> 
+<div align="center">
 
- 
-# 👋 Hey, I'm Naeem! <br>
-🌱 
-I'm a passionate developer who loves bringing ideas to life through code. With a knack for crafting seamless web experiences, I thrive on solving complex problems and building projects that make a difference. Currently, I'm diving deeper into modern web frameworks and cloud technologies, always eager to learn and grow.
-🌱 Learning Journey: Exploring advanced TypeScript patterns and serverless architectures.⚡ Fun Fact: I once debugged a production issue while on a hiking trail—talk about coding in the wild!<br>⚡ Turning Ideas into Reality <br>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:101827,50:172554,100:0f766e&text=Naeem%20Ashraf&fontColor=ffffff&fontSize=54&fontAlignY=42&desc=FULL-STACK%20ENGINEER%20%2F%20TECHNICAL%20LEAD%20%2F%20AI%20BUILDER&descAlignY=62&descSize=13&animation=fadeIn" width="100%" alt="Naeem Ashraf — Full-Stack Engineer, Technical Lead and AI Builder"/>
 
-# 💻 Tech Stack:
-I work with a wide range of tools and technologies to build robust, scalable applications: <br>
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=flat&logo=heroku&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=flat&logo=github&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=flat&logo=angular&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=flat&logo=nodemon&logoColor=%BBDEAD) ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=flat&logo=pnpm&logoColor=f69220) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=flat&logo=react%20query&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=react-router&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=flat&logo=socket.io&badgeColor=010101) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=flat&logo=redux&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=flat&logo=SASS&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=flat&logo=gitlab&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=flat&logo=jira&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=flat&logo=swagger&logoColor=white) ![Babel](https://img.shields.io/badge/Babel-F9DC3e?style=flat&logo=babel&logoColor=black)
+<a href="https://naeem-ashraf.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-0F766E?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/naeem-ashraf-242663190/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-2563EB?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:ngs.naeemashraf@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Get%20in%20touch-64748B?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/NP5555"><img src="https://img.shields.io/badge/GITHUB-@NP5555-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+
+**Engineering products. Architecting systems. Turning ideas into software that ships.**
+
+Lahore, Pakistan · Working across frontend, backend, cloud, AI and Web3
+
+</div>
+
+---
+
+## `01` / Profile
+
+I'm a full-stack software engineer and technical lead who enjoys working across the entire product lifecycle — from shaping an idea and designing its architecture to building, deploying and improving production applications.
+
+My focus is on **practical engineering, scalable backend systems, clean user experiences and intelligent product capabilities**. I work with product teams to translate complex requirements into maintainable software, and I value ownership as much as implementation.
+
+- Building end-to-end web platforms with **React, Next.js, Angular, Node.js and NestJS**.
+- Designing APIs, data models, integrations and real-time application workflows.
+- Exploring **LLM-powered features, AI agents and automation** that solve real product problems.
+- Working with cloud infrastructure, deployment pipelines and containerized environments.
+- Bringing blockchain and Web3 capabilities into user-facing applications when they add value.
+
+## `02` / Selected Work
+
+A few projects that reflect the kind of products and engineering problems I work on.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏏 CriczApp
+**Live cricket platform**
+
+A cricket-focused product built around match data, live experiences and real-time updates.
+
+`Next.js` `React` `NestJS` `PostgreSQL` `Redis`
+
+[Visit criczapp.com →](https://criczapp.com/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 AI Chatbot
+**LLM-powered application**
+
+A conversational AI application integrating Google's Gemini model into a practical user experience.
+
+`React` `TypeScript` `Gemini`
+
+[View repository →](https://github.com/NP5555/ai-chatbot)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ♟️ Blockchain Chess Arena
+**Web3 gaming concept**
+
+A decentralized chess experience exploring blockchain-based game mechanics and rewards.
+
+`React` `Solidity` `Web3`
+
+[View repository →](https://github.com/NP5555/blockchain-chess-arena)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏠 House Owner Club
+**Backend engineering**
+
+A property-platform backend foundation with authentication, database migrations and decentralized storage integration.
+
+`NestJS` `PostgreSQL` `JWT` `IPFS`
+
+[View repository →](https://github.com/NP5555/house-owner-club-backend)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+**More work, experience and project details**
+
+<a href="https://naeem-ashraf.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio"/></a>
+
+</div>
+
+## `03` / Technology
+
+The tools I use to design, build and ship products.
+
+<details open>
+<summary><b>Frontend Engineering</b></summary>
+<br/>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,redux,tailwind,html,css&perline=9&theme=dark" alt="Frontend: React, Next.js, Angular, TypeScript, JavaScript, Redux, Tailwind CSS, HTML and CSS"/>
+</p>
+</details>
+
+<details open>
+<summary><b>Backend & Data Engineering</b></summary>
+<br/>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,postgres,mysql,redis,supabase&perline=8&theme=dark" alt="Backend and data: Node.js, Express, NestJS, MongoDB, PostgreSQL, MySQL, Redis and Supabase"/>
+</p>
+</details>
+
+<details open>
+<summary><b>Cloud, DevOps & Developer Tooling</b></summary>
+<br/>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,git,github,postman,linux&perline=8&theme=dark" alt="Cloud and tooling: AWS, Docker, Kubernetes, GitHub Actions, Git, GitHub, Postman and Linux"/>
+</p>
+</details>
+
+<details open>
+<summary><b>AI, Automation & Web3</b></summary>
+<br/>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=solidity,ethereum&perline=8&theme=dark" alt="Web3: Solidity and Ethereum"/>
+</p>
+
+**Beyond the icons:** LLM APIs · AI-assisted development · Agentic workflows · Prompt engineering · REST APIs · Socket.IO · JWT · OAuth · Third-party integrations
+</details>
+
+## `04` / How I Work
+
+| Principle | What it means in practice |
+|---|---|
+| **Architecture before shortcuts** | Choose clear boundaries and maintainable patterns before adding complexity. |
+| **Production over prototypes** | Consider performance, security, reliability and observability from the start. |
+| **End-to-end ownership** | Understand the requirement, build the solution, test it and support its delivery. |
+| **AI with engineering judgment** | Use AI to accelerate implementation while reviewing, testing and owning the result. |
+| **Team-first delivery** | Communicate clearly, break down work and help teams move forward together. |
+
+## `05` / GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=NP5555&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2DD4BF&icon_color=2DD4BF&text_color=C9D1D9&rank_icon=github" alt="GitHub profile statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NP5555&layout=compact&hide_border=true&bg_color=0D1117&title_color=2DD4BF&text_color=C9D1D9" alt="Most used programming languages"/>
+
+<img src="https://streak-stats.demolab.com?user=NP5555&hide_border=true&background=0D1117&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
+
+</div>
+
+## `06` / Connect
+
+Have a product idea, an engineering challenge or an opportunity to collaborate? Let's talk.
+
+<div align="center">
+
+<a href="https://naeem-ashraf.vercel.app/">WEBSITE</a> &nbsp; / &nbsp;
+<a href="https://www.linkedin.com/in/naeem-ashraf-242663190/">LINKEDIN</a> &nbsp; / &nbsp;
+<a href="mailto:ngs.naeemashraf@gmail.com">EMAIL</a>
+
 <br/>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/ChNaeemPansota) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/naeem_pansota_official) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/naeem-242663190/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/itsNaeemPansota) 
+<sub>Built with curiosity · Engineered with intent · Delivered with ownership</sub>
 
-🚀 What I'm Working On
-<br>Building a real-time chat app with Socket.io and React.
-<br>Experimenting with serverless APIs on AWS Lambda.
-<br>Contributing to open-source projects to give back to the community.
-
-🤝 Let's Collaborate
-I'm always excited to work on innovative projects or contribute to open-source.<br> Feel free to reach out if you have an idea or need a hand!
-<br>📫 Reach me at: LinkedIn or X💬 Ask me about: React, Node.js, or how to make the perfect cup of chai!
-<br> Naeem's GitHub Profile
- <br>Crafting code, one commit at a time.
 </div>
